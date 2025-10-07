@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+langchain
+google-generativeai
+PyMuPDF
+python-dotenv
+requests
+tqdm
+apscheduler
